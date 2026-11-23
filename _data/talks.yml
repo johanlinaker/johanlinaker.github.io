@@ -24,6 +24,12 @@ types:
   label: Paper presentations
   short: Paper presentations
 items:
+- type: invited-talk
+  year: 2026
+  text: '*Europas arbete för ökad digital suveränitet och rådighet – en utblick*. (2026, November). Konferensen Medvetna Val för Digital Suveränitet - NyTeknik . Invited talk, Stockholm, Sweden. '
+  links:
+  - label: Slides
+    url: https://www.linaker.se/assets/slides/Digital-suveränitet-NyTeknik.pdf
 - type: keynote
   year: 2026
   text: '*Promoting a sovereign and robust digital infrastructure. Strategic dilemmas in digital governance*. (2026, November). Beyond GovTech and Ministry of Foreign Affairs. Keynote, Copenhagen, Denmark.'
@@ -65,7 +71,7 @@ items:
     url: https://www.linaker.se/assets/slides/Funding-Impact-ESEM2026.pdf
 - type: panel
   year: 2026
-  text: '*Global Cooperation: Free and Open Source (FOSS) and Digital Sovereignty*. (2026, October). Digital Sovereignty in the Age of AI - WASP HS, Stockholm Sweden.'
+  text: '*Global Cooperation: Free and Open Source (FOSS) and Digital Sovereignty*. (2026, October). Digital Sovereignty in the Age of AI - WASP HS. Invited panelist, Stockholm Sweden.'
 - type: Keynotes
   year: 2026
   text: '*Open Source At The Crossroads And The Fight To Stay Open*. (2026, October). Linux Foundation Open Source Summit Europe. Keynote, Prague, Czech Republic.'
@@ -80,7 +86,7 @@ items:
     url: https://www.linaker.se/assets/slides/Digital-suveränitet-SeniorNet.pdf
 - type: panel
   year: 2026
-  text: '*OPEN - vi deler*. (2026, Aug). Vilde Teknologier, Aarhus municipality, Denmark. Invited panel, Aarhus, Denmark.'
+  text: '*OPEN - vi deler*. (2026, Aug). Vilde Teknologier, Aarhus municipality, Denmark. Invited panelist, Aarhus, Denmark.'
 - type: invited-talk
   year: 2026
   text: '*Öppenhet och Digital Suveränitet i en Skiftande Omvärld*. (2026, June). Region Örebro län. Invited talk, virtual.'
@@ -139,7 +145,7 @@ items:
     url: https://www.youtube.com/watch?v=Ucyqgg5GZZ8
 - type: panel
   year: 2026
-  text: '*Making Open Source Work in the Public Sector*. (2026, Febuary). Panel moderator, National Open Source Innovation Summit 2026, Dublin, Ireland.'
+  text: '*Making Open Source Work in the Public Sector*. (2026, Febuary). Invited moderator, National Open Source Innovation Summit 2026, Dublin, Ireland.'
 - type: invited-talk
   year: 2026
   text: '*Digital suveränitet och beredskap inom hälso och sjukvård*. (2026, January). Hälso- och Sjukvårdsnätverket. Invited talk, virtual.'
@@ -160,7 +166,7 @@ items:
     url: https://www.linaker.se/assets/slides/Local-Gov-OSOR-FOSDEM-v2.pdf
 - type: panel
   year: 2026
-  text: '*OSPOs as Sovereignty Engines*. (2026, January). Panel moderator, EU Open Source Policy Summit, Brussels, Belgium.'
+  text: '*OSPOs as Sovereignty Engines*. (2026, January). Invited moderator, EU Open Source Policy Summit, Brussels, Belgium.'
   links:
   - label: Recording
     url: https://www.youtube.com/watch?v=qcxaBetVrLc
@@ -213,10 +219,10 @@ items:
     url: https://www.linaker.se/assets/slides/Digital-suveränitet-Dataföreningen.pdf
 - type: panel
   year: 2025
-  text: '*The Danish Public Sector & Open Source: What is Missing?*. (2025, October). Invited Panel Moderator, OFE Capital Series Denmark, Folketinget, Copenhagen, Denmark.'
+  text: '*The Danish Public Sector & Open Source: What is Missing?*. (2025, October). Invited Moderator, OFE Capital Series Denmark, Folketinget, Copenhagen, Denmark.'
 - type: panel
   year: 2025
-  text: '*Open Source Software in Research*. (2025, October). Invited panel, Lund University National Open Science community, virtual, Sweden.'
+  text: '*Open Source Software in Research*. (2025, October). Invited panelist, Lund University National Open Science community, virtual, Sweden.'
   links:
   - label: Slides
     url: https://www.linaker.se/assets/slides/OSS-as-open-science-SciLifeLab-panel.pdf
@@ -462,7 +468,7 @@ items:
     url: https://www.linaker.se/assets/slides/Municipal-OSS-OpenSym-OSS-2023.pdf
 - type: panel
   year: 2023
-  text: '*Förvaltningsmodeller Öppen Källkod*. (2023, June). NOSAD workshop. Invited panel and talk, Hybrid.'
+  text: '*Förvaltningsmodeller Öppen Källkod*. (2023, June). NOSAD workshop. Invited panelist and talk, Hybrid.'
   links:
   - label: Slides
     url: https://www.linaker.se/assets/slides/OSS-governance-NOSAD-final.pdf
@@ -476,7 +482,7 @@ items:
     url: https://www.youtube.com/watch?v=P5i8P8EJr_c
 - type: panel
   year: 2023
-  text: '*Cybersecurity: Understanding the Role of Open Source in Society*. (2023, April). OpenForum Europe Seminar. Open Source Driving the European Digital Decade. Panel, Stockholm, Sweden.'
+  text: '*Cybersecurity: Understanding the Role of Open Source in Society*. (2023, April). OpenForum Europe Seminar. Open Source Driving the European Digital Decade. Invited panelist, Stockholm, Sweden.'
 - type: invited-talk
   year: 2023
   text: '*A Study on OSPOs in the European Public Sector*. (2023, March). Open Source Observatory (OSOR) webinar on Public services open-source governance and collaboration. Invited talk, Virtual.'
