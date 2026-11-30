@@ -209,7 +209,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md",
+                "file": "_posts/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md",
                 "mode": "source",
                 "source": true
               },
@@ -370,7 +370,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md"
+                "file": "_posts/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -398,34 +398,35 @@
   },
   "active": "4119e68a3600cce4",
   "lastOpenFiles": [
-    "Pasted image 20261130070046.png",
-    "Pasted image 20261130070029.png",
-    "Pasted image 20261130070011.png",
-    "Pasted image 20261130065927.png",
-    "Pasted image 20261130065859.png",
-    "Pasted image 20261130065825.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/teaser.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070046.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070029.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070011.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065927.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065859.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065825.png",
+    "assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards",
     "_posts/2026-10-08-new-paper-making-impact-visible-in-funding-of-open-source-software.md",
+    "assets/images/New folder",
     "2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md",
+    "_posts/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards.md",
+    "assets/Pasted image 20261130070046.png",
+    "assets/Pasted image 20261130070029.png",
+    "assets/Pasted image 20261130070011.png",
+    "assets/Pasted image 20261130065927.png",
     "assets/slides/data-ecosystems-ITU.pdf",
     "assets/slides/mso32D0.tmp",
     "_posts/2026-10-08-debattinlagg-budskap-till-en-ny-regering-infor-regeln-oppen-programvara-forst.md",
     "_posts/2026-10-08-considering-open-source-software-in-public-procurement.md",
-    "assets/images/2026-10-08-new-paper-making-impact-visible-in-funding-of-open-source-software/teaser.jpg",
     "assets/images/2026-10-08-new-paper-making-impact-visible-in-funding-of-open-source-software",
-    "assets/images/New folder",
     "assets/slides/Funding-Impact-ESEM2026.pdf",
     "assets/slides/msoF085.tmp",
-    "assets/images/2026-10-08-debattinlagg-budskap-till-en-ny-regering-infor-regeln-oppen-programvara-forst/teaser.jpg",
     "assets/images/2026-10-08-debattinlagg-budskap-till-en-ny-regering-infor-regeln-oppen-programvara-forst",
     "_pages/publications.md",
     "assets/slides/lfosseu2026.pdf",
     "assets/slides/Unconfirmed 212817.crdownload",
-    "_data/publications.yml",
     "_pages/activity.md",
     "_posts/2026-09-15-new-report-national-support-structures-and-capabilities-for-growing-digital-sovereignty-through-sharing-and-reuse-of-open-source-software-in-the-public-sector.md",
-    "assets/images/2026-09-15-new-report-national-support-structures-and-capabilities-for-growing-digital-sovereignty-through-sharing-and-reuse-of-open-source-software-in-the-public-sector/teaser.jpg",
-    "assets/images/2026-09-15-new-report-national-support-structures-and-capabilities-for-growing-digital-sovereignty-through-sharing-and-reuse-of-open-source-software-in-the-public-sector/clip_image024.png",
-    "assets/images/2026-09-15-new-report-national-support-structures-and-capabilities-for-growing-digital-sovereignty-through-sharing-and-reuse-of-open-source-software-in-the-public-sector/clip_image023.png",
     "_posts/2026-03-27-digital-suveranitet-fran-osynliga-beroenden-till-strategiska-val.md",
     "_posts/2026-07-13-new-paper-advancing-digital-government-through-open-source-indicators.md",
     "_pages/research.md",
@@ -442,7 +443,6 @@
     "_posts/2026-06-18-study-published-on-public-sector-open-source-program-offices.md",
     "_posts/2026-06-10-ny-open-source-policy-fran-digg-ute.md",
     "_posts/2026-06-04-eus-suveranitetspaket-visar-vagen-mot-digital-radighet.md",
-    "_posts/2026-05-15-europakommentaren-samverkan-nyckel-till-starkt-europeisk-digital-suveranitet-och-kontroll.md",
-    "_posts/2026-06-21-conversation-piece-on-europe-s-tech-sovereignty-package.md"
+    "_posts/2026-05-15-europakommentaren-samverkan-nyckel-till-starkt-europeisk-digital-suveranitet-och-kontroll.md"
   ]
 }
