@@ -12,6 +12,9 @@ header:
   teaser: "/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/teaser.png"
 ---
 
+<div class="thumbnail-container">
+<img src="/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/teaser.png" alt=""></div>
+
 *This post is based on my [keynote fire-side chat with Nithya Ruff](https://www.youtube.com/watch?v=FK4Fc-zuHqk) at the Linux Foundation Europe Open Source Summit 2026 in Prague, where we discussed open source, geopolitics and the role of stewards. [Slides](https://www.youtube.com/watch?v=FK4Fc-zuHqk) and [recording](https://www.youtube.com/watch?v=FK4Fc-zuHqk) also available.*
 
 ## TL;DR / Summary
