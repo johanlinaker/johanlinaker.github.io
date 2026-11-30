@@ -46,7 +46,7 @@ header:
 
 ### The geopolitical backdrop we live in today
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065825.png]
+![Sovereignty slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130065825.png)
 
 Digital infrastructure is a critical enabler and underpinning of societies, more and more merged together with the physical infrastructure. For many governments, the digital parts have been managed through outsourcing, resulting in capability gaps, complicated lock-ins and structural dependencies.
 
@@ -62,7 +62,7 @@ First, governments need to start realising that digital sovereignty is not about
 
 It is about collaborating at the core, and innovating at the edge. Open source permits governments to share a common digital public infrastructure at the underpinning layers without requiring political alignment on top. Sharing, reuse and collaboration are possible even in cases of geopolitical rivalry.
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065927.png]
+![Collaboration at the core slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130065927.png)
 
 However, to ensure sovereignty, or rather control, governments need to monitor, engage and invest in areas of strategic importance, just as industry has come to learn. Influence doesn't come for free. Robustness and security don't come for free either. Digital infrastructure needs caring for, just like roads and bridges.
 
@@ -70,7 +70,7 @@ On top of the open source platforms, governments can use mechanisms for managing
 
 ### Lessons learned from industry
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130065859.png]
+![Industry and public sector slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130065859.png)
 
 Companies have been collaborating on software, more or less successfully, since the 60s and 70s. Governments, relatively speaking, have just begun their journey. While open source policy and adoption have been noted since the term was coined, it has never really taken off on a broader scale.
 
@@ -88,7 +88,7 @@ Another key development is how a broader scheme for sustainable maintenance of t
 
 ### The role and need of stewards
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070011.png]
+![Stewards slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130070011.png)
 
 The public sector's needs are very much similar to those of industry and the wider community. Convening power, along with neutral and trusted platforms, is needed to enable inclusive and open collaboration across all types of borders.
 
@@ -103,7 +103,7 @@ The [Nordic Institute for Interoperability Solutions (NIIS)](https://www.niis.or
 
 #### Is there a need for new forms of stewardship bodies?
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070029.png]
+![New forms of stewardship slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130070029.png)
 
 Incumbent stewards can still play an important role on the core and horizontal infrastructure layers. Further up the stack, however, use cases become much narrower, following regional, national and local regulations, processes, language, norms and culture.
 
@@ -115,7 +115,7 @@ Just as foundations have started to interface and share knowledge, for example t
 
 ### AI and the need for pushing collaboration down the stack
 
-![/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted image 20261130070046.png]
+![AI slide](/assets/images/2026-11-30-on-georivalry-collaboration-and-need-for-new-stewards/Pasted%20image%2020261130070046.png)
 
 With AI entering, we need to broaden our perception of open collaboration and innovation. With open source AI, we also need to consider the many data commons and ecosystems used for training and benchmarking foundation models, as well as fine-tuned models further down the model supply chain. We also need to consider the software tools and infrastructure that enable training and benchmarking. Compute is another key constraint, as are the technical competencies going into the design and training efforts.
 
