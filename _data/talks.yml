@@ -78,6 +78,8 @@ items:
   links:
   - label: Slides
     url: https://www.linaker.se/assets/slides/lfosseu2026.pdf
+  - label: Recording:
+    url: https://www.youtube.com/watch?v=FK4Fc-zuHqk
 - type: invited-talk
   year: 2026
   text: '*Öppenhet och Digital Suveränitet i en Skiftande Omvärld*. (2026, September). SeniorNet. Invited talk, virtual.'
