@@ -151,7 +151,9 @@ items:
 - type: opponent-discussant
   text: 'Opponent: Xingru Chen. Licentiate thesis: Improving Internal Software Reuse in the Context of Contemporary Software Engineering Practices. Supervisors: Muhammad Usman, Deepika Badampudi. 2023. Blekinge Institute of Technology, Karlskrona, Sweden.'
 - type: other-reviewing
-  text: Advisory board. Open Source Observatory (OSOR), Joinup and OpenForum Europe (2022-ongoing).
+  text: Member of UNDP/ITU Open Horizons Adoption Network, support governments in emerging countries on open source adoption (2026-).
+- type: other-reviewing
+  text: Advisory board. Open Source Observatory (OSOR), Joinup and OpenForum Europe (2022-2024).
 - type: other-reviewing
   text: Subject Matter Expert and reviewer. OSPOs in the Public Sector study. OpenForum Europe (2022).
 - type: other-reviewing

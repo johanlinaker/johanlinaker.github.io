@@ -26,10 +26,10 @@ types:
 items:
 - type: invited-talk
   year: 2026
-  text: '*Challenges and Practices for Enabling Open Data Sharing and Collaboration*. (2026, December). MSc source on Software ecosystems - IT University of Copenhagen. Invited talk, Copenhagen, Sweden.'
+  text: '*Challenges and Practices for Enabling Open Data Sharing and Collaboration*. (2026, December). MSc course on Software ecosystems - IT University of Copenhagen. Invited talk, Copenhagen, Sweden.'
   links:
   - label: Slides
-    url: https://www.linaker.se/assets/slides/data-ecosystems-ITU v2.pdf
+    url: https://www.linaker.se/assets/slides/data-ecosystems-ITU-v2.pdf
 - type: invited-talk
   year: 2026
   text: '*Making Impact Visible in Funding of Open Source Software: A Study of the Funders’ Perspective*. (2026, December). CEMES–FIDMA Seminar Towards Digital Sovereignty and Digital Fairness in EU - Malmö University. Invited talk, Malmö, Sweden.'
