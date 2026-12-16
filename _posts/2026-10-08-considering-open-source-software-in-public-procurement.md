@@ -2,7 +2,7 @@
 title: "Considering Open Source Software in Public Procurement"
 seo_title: "Considering Open Source Software in Public Procurement"
 excerpt: "..."
-date: 2026-12-08T15:15:28+02:00
+date: 2027-12-08T15:15:28+02:00
 categories:
   - blog
 tags:

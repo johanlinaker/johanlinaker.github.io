@@ -141,6 +141,8 @@ His research often addresses the human and social aspects of software engineerin
 <ul>
     <li>Assistant supervisor for: Konstantin Malysh, 2022-2026, PhD. Student, Lund University Faculty of Engineering, "Tool support for data sharing and management in data ecosystem", Principal supervisor: Prof. Dr. Per Runeson. </li>
     <li>Assistant supervisor for: John Larsson, 2023-2027, PhD. Student, Lund University Faculty of Engineering, "Publicly Driven Data Sharing and Collaboration for More Efficient Freight Transports", Principal supervisor: Prof. Dr. Per Runeson. </li>
+    <li>Assistant supervisor for: Ville Sirviö, 2026-2029, PhD. Student, Åbo University, "Implementing Digital Public Infrastructure: How Non-Technical Factors Influence Selection Decisions in the Public Sector", Principal supervisor: Prof. Dr. Jozsef Mezei. </li>
+    <li>Assistant supervisor for: Lameya Islam, 2027-2031, PhD. Student, Lund University, "Selection and evaluation between generalised and specialised AI models", Principal supervisor: Prof. Dr. Per Runeson. </li>
 </ul>
 
 <div id="education" />

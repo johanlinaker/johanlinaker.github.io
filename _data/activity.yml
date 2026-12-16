@@ -147,6 +147,8 @@ items:
 - type: grant-proposal-reviewing
   text: Vinnova (2020)
 - type: opponent-discussant
+  text: 'Opponent: Yulian Vladimirov Maksimov. Licentiate thesis: Compatability Model for Multi-Party Collaborative AI Systems Development. Supervisors: Kurt Tutschku, Samuel Fricker. 2026. Blekinge Institute of Technology, Karlskrona, Sweden.'
+- type: opponent-discussant
   text: 'Grading Committee: Xingru Chen. PhD thesis: Improving and characterising participatory reuse. Supervisors: Muhammad Usman, Deepika Badampudi. 2026. Blekinge Institute of Technology, Karlskrona, Sweden.'
 - type: opponent-discussant
   text: 'Opponent: Xingru Chen. Licentiate thesis: Improving Internal Software Reuse in the Context of Contemporary Software Engineering Practices. Supervisors: Muhammad Usman, Deepika Badampudi. 2023. Blekinge Institute of Technology, Karlskrona, Sweden.'
